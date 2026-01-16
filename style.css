@@ -1,0 +1,11 @@
+coinbase-bot/
+  src/
+    bot.py
+    coinbase_client.py
+    strategy.py
+    risk.py
+    logger.py
+  .env.example
+  .gitignore
+  requirements.txt
+  README.md
